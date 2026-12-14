@@ -24,7 +24,7 @@ tecnologias novas quando o projeto pede.
 <table>
   <tr>
     <td><b>Linguagens</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,java,python,c" alt="TypeScript, JavaScript, Java, Python, C" /></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,java,python" alt="TypeScript, JavaScript, Java, Python" /></td>
   </tr>
   <tr>
     <td><b>Back-end</b></td>
