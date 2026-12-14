@@ -4,8 +4,8 @@
 
 **Desenvolvedor Full Stack** · TypeScript · Node.js · React · React Native
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christian-michelson/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christian.m.michelson@gmail.com)
+<a href="https://www.linkedin.com/in/christian-michelson/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:christian.m.michelson@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="E-mail" /></a>
 
 </div>
 
@@ -13,14 +13,13 @@ Desenvolvo sistemas web e mobile do banco de dados à interface, com integraçõ
 meio do caminho. Gosto de entender o problema de negócio antes do código e de aprender
 tecnologias novas quando o projeto pede.
 
-### 🚀 Agora
+## Sobre
 
-- 💼 Desenvolvedor Full Stack na **Allsoft**, em sistemas SaaS de força de vendas e gestão de despesas, web e mobile, integrados ao ERP CIGAM
-- 🎓 Concluindo **Ciência da Computação** na UNIJUÍ (2026), com TCC sobre agentes de programação com IA
-- 🤖 Interessado em IA aplicada ao desenvolvimento: agentes, Model Context Protocol e LLMs locais
-- 🌱 Sempre aprendendo uma stack nova
+- Desenvolvedor Full Stack em sistemas SaaS de força de vendas e gestão de despesas, web e mobile, integrados a ERP
+- Concluindo **Ciência da Computação** na UNIJUÍ (2026), com TCC sobre agentes de programação com IA
+- Interessado em IA aplicada ao desenvolvimento: agentes, Model Context Protocol e LLMs locais
 
-### 🛠️ Tecnologias
+## Tecnologias
 
 <table>
   <tr>
@@ -33,7 +32,7 @@ tecnologias novas quando o projeto pede.
   </tr>
   <tr>
     <td><b>Front-end e mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="React, Next.js, Tailwind CSS, Vite" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite" alt="React, React Native, Next.js, Tailwind CSS, Vite" /></td>
   </tr>
   <tr>
     <td><b>Dados</b></td>
@@ -44,5 +43,3 @@ tecnologias novas quando o projeto pede.
     <td><img src="https://skillicons.dev/icons?i=docker,linux,git,gitlab,jest,vitest" alt="Docker, Linux, Git, GitLab, Jest, Vitest" /></td>
   </tr>
 </table>
-
-Também: React Native e Expo · Oracle e SQL Server · Playwright · MPI
