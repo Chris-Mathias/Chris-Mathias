@@ -15,8 +15,8 @@ tecnologias novas quando o projeto pede.
 
 ## Sobre
 
-- Desenvolvedor Full Stack em sistemas SaaS de força de vendas e gestão de despesas, web e mobile, integrados a ERP
-- Concluindo **Ciência da Computação** na UNIJUÍ (2026), com TCC sobre agentes de programação com IA
+- Desenvolvedor Full Stack em sistemas de força de vendas e gestão de despesas, web e mobile, integrados a ERP
+- Concluindo **Ciência da Computação** na UNIJUÍ (2026)
 - Interessado em IA aplicada ao desenvolvimento: agentes, Model Context Protocol e LLMs locais
 
 ## Tecnologias
